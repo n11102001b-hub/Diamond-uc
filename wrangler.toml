@@ -1,0 +1,19 @@
+name = "diamond-uc-shop"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "diamond-uc-db"
+database_id = "REPLACE_WITH_DATABASE_ID"
+
+[vars]
+SHOP_NAME = "Diamond UC"
+CURRENCY = "RUB"
+# Set ADMIN_TELEGRAM_ID as a secret, not here.
+# Set BOT_TOKEN and WEBHOOK_SECRET as secrets.
+# Payment and fulfillment are intentionally disabled until you have an authorized provider.
