@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080914">
+  <title>Diamond UC — PUBG Mobile UC</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">💎 DIAMOND <span>UC</span></a>
+    <a class="bot-link" href="https://t.me/YourBotUsername">Telegram ↗</a>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">PUBG MOBILE • UC SHOP</div>
+      <h1>ТВОЙ МИР.<br><span>ТВОИ UC.</span></h1>
+      <p>Diamond UC — магазин пополнения PUBG Mobile.</p>
+      <div class="hero-glow"></div>
+    </section>
+    <section class="shop">
+      <div class="section-head">
+        <div><div class="eyebrow">КАТАЛОГ</div><h2>Выбери пакет UC</h2></div>
+        <span class="secure">● Защищённый заказ</span>
+      </div>
+      <div id="products" class="products"><p class="muted">Загрузка каталога…</p></div>
+      <form id="order-form" class="order-panel">
+        <h3>Оформление заказа</h3>
+        <label>Выбранный пакет<select id="product" required></select></label>
+        <label>Player ID PUBG Mobile<input id="player-id" inputmode="numeric" pattern="[0-9]{5,20}" minlength="5" maxlength="20" placeholder="Например, 5123456789" required></label>
+        <button type="submit">Создать заказ <span>→</span></button>
+        <p class="fine">Не вводите пароль от игрового аккаунта. Создание заказа не означает оплату или пополнение.</p>
+        <div id="result" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+    <section class="notice">
+      <b>Важно</b>
+      <p>Это стартовая версия. Цены, приём платежей и выдача UC отключены до подключения проверенного платёжного провайдера и официального поставщика с разрешённым API.</p>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> Diamond UC · Не является официальным сайтом PUBG Mobile.</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
